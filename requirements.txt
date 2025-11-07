@@ -1,0 +1,25 @@
+# Backend Dependencies (FastAPI + Kafka)
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+kafka-python-ng==2.2.3
+pydantic==2.12.3
+
+# Database Dependencies
+python-dotenv==1.0.0
+supabase==2.9.0
+psycopg2-binary==2.9.9
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+
+# Frontend Dependencies (Streamlit)
+streamlit==1.29.0
+requests==2.31.0
+
+# Real-time/Socket Dependencies
+websockets==15.0.1
+
+# HTTP Client (required by supabase)
+httpx==0.27.0
